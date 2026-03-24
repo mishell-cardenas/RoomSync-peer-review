@@ -103,6 +103,7 @@ function ChoreForm({ chore, onClose }) {
             onChange={(e) => setStatus(e.target.value)}
           >
             <option value="pending">Pending</option>
+            // in-progress doesn't match backend term of in_progress 
             <option value="in-progress">In Progress</option>
             <option value="completed">Completed</option>
           </select>
