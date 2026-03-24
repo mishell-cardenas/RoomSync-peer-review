@@ -40,6 +40,7 @@ function ExpenseForm({ expense, onClose }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body),
       });
+      // consider validating respose such as if(!response.ok) for better error handling 
       onClose();
     } catch (err) {
       console.error('Failed to save expense:', err);
