@@ -54,6 +54,7 @@ router.post('/', async (req, res) => {
 });
 
 // PUT /api/expenses/:id – update an expense
+// this router is acting more like a patch so consider using past instead of put
 router.put('/:id', async (req, res) => {
   try {
     const db = getDb();
