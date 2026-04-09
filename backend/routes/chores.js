@@ -29,6 +29,7 @@ router.get('/:id', async (req, res) => {
     if (!chore) return res.status(404).json({ error: 'Chore not found' });
     res.json(chore);
   } catch (err) {
+    // should be a 404 response 
     res.status(500).json({ error: err.message });
   }
 });
